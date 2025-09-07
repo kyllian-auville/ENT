@@ -1,0 +1,24 @@
+.mag-modal-explorer-swiper {
+  height: 270px !important;
+  display: flex !important;
+  justify-content: center !important;
+  flex-direction: column !important;
+}
+.mag-modal-explorer-image {
+  max-width: 580px;
+  max-height: 250px;
+  padding-bottom: 2rem;
+}
+#onboarding-modal-magneto {
+  .modal-body {
+    margin-block: 0 !important;
+  }
+  .swiper.swiper-horizontal {
+    padding-bottom: 2.5rem !important;
+  }
+}
+
+#onboarding-modal-magneto .swiper-pagination-bullet-active {
+  opacity: 1;
+  background-color: var(--theme-palette-primary-main);
+}

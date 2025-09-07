@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": ["string", "null"]
+    },
+    "title": {
+      "type": ["string", "null"]
+    },
+    "imageUrl": {
+      "type": ["string", "null"]
+    },
+    "backgroundUrl": {
+      "type": ["string", "null"]
+    },
+    "description": {
+      "type": ["string", "null"]
+    },
+    "folderId": {
+      "type": ["string", "null"]
+    },
+    "public": {
+      "type": "boolean"
+    },
+    "shared": {
+      "type": "boolean"
+    },
+    "deleted": {
+      "type": "boolean"
+    },
+    "isLocked": {
+      "type": "boolean"
+    },
+    "layoutType": {
+      "type": "string"
+    },
+    "canComment": {
+      "type": "boolean"
+    },
+    "displayNbFavorites": {
+      "type": "boolean"
+    },
+    "cardIds": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "sectionIds": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "isExternal": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "resourceId": {
+      "type": "string"
+    },
+    "resourceUrl": {
+      "type": ["string", "null"]
+    },
+    "resourceType": {
+      "type": "string"
+    },
+    "caption": {
+      "type": "string"
+    },
+    "locked": {
+      "type": "boolean"
+    },
+    "description": {
+      "type": "string"
+    },
+    "parentId": {
+      "type": "number"
+    },
+    "sectionId": {
+      "type": "string"
+    },
+    "boardId": {
+      "type": "string"
+    }
+  },
+  "required": ["resourceType"]
+}

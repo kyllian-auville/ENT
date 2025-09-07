@@ -1,0 +1,18 @@
+ul.grid {
+  padding-top: 15px;
+
+  li.folderSizing {
+    .card {
+      padding: unset !important;
+      margin: unset !important;
+    }
+  }
+}
+
+.title::first-letter {
+  text-transform: none;
+}
+
+.left-float {
+  float: left;
+}
